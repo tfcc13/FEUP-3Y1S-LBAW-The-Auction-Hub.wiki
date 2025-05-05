@@ -50,7 +50,7 @@ This section outlines the actors and user stories, detailing the roles and inter
 
 System actors are represented in Fig.1 and described in Table.1.
 
-![actors](docs/images/er/actors.png)
+![actors](https://github.com/tfcc13/FEUP-3Y1S-LBAW-The-Auction-Hub/blob/main/docs/images/er/actors.png)
 
 
 
@@ -248,7 +248,7 @@ The artifact includes both the sitemap and wire frames, offering a clear overvie
 
 The following sitemap provides a visual representation of the structure and navigation flow within The Auction Hub platform.
 
-![sitemap_4_](images/docs/er/sitemap.jpg)
+![sitemap_4_](https://github.com/tfcc13/FEUP-3Y1S-LBAW-The-Auction-Hub/blob/main/docs/images/er/sitemap.jpg)
 <figcaption>Fig.2 - Application sitemap.</figcaption>
 
 ### 2. Wireframes
@@ -257,7 +257,7 @@ The following wireframes illustrate a representation of some of the most importa
 
 #### UI11: Landing Page
 
-![New_Landing_Page](images/docs/er/new_landing_page.jpg)
+![New_Landing_Page](https://github.com/tfcc13/FEUP-3Y1S-LBAW-The-Auction-Hub/blob/main/docs/images/er/new_landing_page.jpg)
 
 <figcaption>Fig.3 - Landing page wire frame</figcaption>
 
@@ -272,7 +272,7 @@ The following wireframes illustrate a representation of some of the most importa
 
 #### UI12: User Profile Page
 
-![The_Auction_Hub_Other_User_profile](images/docs/er/the_auction_hub_other_user_profile.jpg)
+![The_Auction_Hub_Other_User_profile](https://github.com/tfcc13/FEUP-3Y1S-LBAW-The-Auction-Hub/blob/main/docs/images/er/the_auction_hub_other_user_profile.jpg)
 
 <figcaption>Fig.4 - User profile wire frame</figcaption>
 <br>
@@ -288,7 +288,7 @@ The following wireframes illustrate a representation of some of the most importa
 
 #### UI13:Auction Page 
 
-![Auction_Page](images/docs/er/auction_page.jpg)
+![Auction_Page](https://github.com/tfcc13/FEUP-3Y1S-LBAW-The-Auction-Hub/blob/main/docs/images/er/auction_page.jpg)
 <figcaption>Fig.5 - Auction page wire frame</figcaption>
 <br>
 
@@ -301,7 +301,7 @@ The following wireframes illustrate a representation of some of the most importa
 
 #### UI14: User Auctions
 
-![My_Auctions_Page](images/docs/er/my_auctions_Page.jpg)
+![My_Auctions_Page](https://github.com/tfcc13/FEUP-3Y1S-LBAW-The-Auction-Hub/blob/main/docs/images/er/my_auctions_page.jpg)
 
 
 <figcaption>Fig.6 - User auction page wire frame</figcaption>
