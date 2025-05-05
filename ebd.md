@@ -13,7 +13,7 @@ The goal of this artifact is to describe the conceptual model of the database an
 
 The UML diagram in Figure 1 illustrates the primary entities of The Auction Hub, detailing their relationships, attributes domains, and cardinality.  This model serves as the structural basis for The Auction Hub database design and organization.
 
-![lbaw_data](docs/images/ebd/lbaw_data.jpg)
+![lbaw_data](https://github.com/tfcc13/FEUP-3Y1S-LBAW-The-Auction-Hub/blob/main/docs/images/ebd/lbaw_data.jpg)
 <figcaption>Fig.1 - Conceptual Model UML Diagram.</figcaption>
 <br>
 
