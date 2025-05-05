@@ -40,18 +40,18 @@ Here, [Administration URL](http://127.0.0.1:8001/admin/dashboard), you can acces
 
 Users can see our about us, the terms of service and privacy policy in our home page.
 
-![about_us](docs/images/pa/about_us.png)
+![about_us](https://github.com/tfcc13/FEUP-3Y1S-LBAW-The-Auction-Hub/blob/main/docs/images/pa/about_us.png)
 
 <figcaption>Fig.1 - About us.</figcaption>
 <br>
 
 
-![terms_of_service](docs/images/pa/terms_of_service.png)
+![terms_of_service](https://github.com/tfcc13/FEUP-3Y1S-LBAW-The-Auction-Hub/blob/main/docs/images/pa/terms_of_service.png)
 <figcaption>Fig.2 - Terms of Service.</figcaption>
 <br>
 
 
-![privacy_policy](docs/images/pa/privacy_policy.png)
+![privacy_policy](https://github.com/tfcc13/FEUP-3Y1S-LBAW-The-Auction-Hub/blob/main/docs/images/pa/privacy_policy.png)
 
 <figcaption>Fig.3 - Privacy Policy.</figcaption>
 <br>
@@ -66,12 +66,12 @@ We have some client side validation for user input in the following images.
 When user is inputing an invalid IBAN the page shows a message indicating that. When user inserts a correct IBAN the message disappears.
 
 
-![client_iban_valid](docs/images/pa/client_iban_valid.png)
+![client_iban_valid](https://github.com/tfcc13/FEUP-3Y1S-LBAW-The-Auction-Hub/blob/main/docs/images/pa/client_iban_valid.png)
 <figcaption>Fig.4 - Client side IBAN validation.</figcaption>
 <br>
 
 
-![client_iban_valid2](docs/images/pa/client_iban_valid2.png)
+![client_iban_valid2](https://github.com/tfcc13/FEUP-3Y1S-LBAW-The-Auction-Hub/blob/main/docs/images/pa/client_iban_valid2.png)
 
 <figcaption>Fig.5 - Client side IBAN help.</figcaption>
 <br>
@@ -82,14 +82,14 @@ When user tries to deposit/withdraw an amount above 100000$ gets a message sayin
 When user tries to deposit/withdraw an amount above 100000$ gets a message saying it's not allowed through the client side.
 
 
-![client_amount_valid](docs/images/pa/client_amount_valid.png)
+![client_amount_valid](https://github.com/tfcc13/FEUP-3Y1S-LBAW-The-Auction-Hub/blob/main/docs/images/pa/client_amount_valid.png)
 <figcaption>Fig.6 - Client side amount validation.</figcaption>
 <br> 
 
 In create auction, when user tries to insert a start price above 12 digits or insert an image above 2 MB gets a client side message saying that it's not allowed.
 
 
-![create_auction_valid](docs/images/pa/create_auction_valid.png)
+![create_auction_valid](https://github.com/tfcc13/FEUP-3Y1S-LBAW-The-Auction-Hub/blob/main/docs/images/pa/create_auction_valid.png)
 <figcaption>Fig.7 - Client side create auction validation.</figcaption>
 <br> 
 
@@ -101,19 +101,19 @@ We have some server side validation for user input in the following images.
 When user bids an auction where he is the current top bidder, server responds with a message refering that.
 
 
-![server_side_bidd_valid](docs/images/pa/server_side_bidd_valid.png)
+![server_side_bidd_valid](https://github.com/tfcc13/FEUP-3Y1S-LBAW-The-Auction-Hub/blob/main/docs/images/pa/server_side_bidd_valid.png)
 <figcaption>Fig.8 - Server side bid auction validation for current top bidder.</figcaption>
 <br> 
 
 When user bids an auction and he doesn't have enough balace, server responds with a message refering that.
 
 
-![server_side_bid_valid2](docs/images/pa/server_side_bid_valid2.png)
+![server_side_bid_valid2](https://github.com/tfcc13/FEUP-3Y1S-LBAW-The-Auction-Hub/blob/main/docs/images/pa/server_side_bid_valid2.png)
 <figcaption>Fig.9 - Server side bid auction validation for insufficient balance.</figcaption>
 <br> 
 
 When user tries to login with wrong credentials server responds with an error message.
-![login_valid](docs/images/pa//login_valid.png)
+![login_valid](https://github.com/tfcc13/FEUP-3Y1S-LBAW-The-Auction-Hub/blob/main/docs/images/pa/login_valid.png)
 <figcaption>Fig.10 - Server side login validation.</figcaption>
 <br> 
 
@@ -268,7 +268,7 @@ For sellers, AuctionHub provides an efficient avenue to monetize items you no lo
 
 [Here](https://github.com/tfcc13/FEUP-3Y1S-LBAW-The-Auction-Hub/blob/main/docs/lbaw24136.mp4) you can watch the video with some features.
 
-![fproduct](docs/images/pa//fproduct.png)
+![fproduct](https://github.com/tfcc13/FEUP-3Y1S-LBAW-The-Auction-Hub/blob/main/docs/images/pa/fproduct.png)
 <figcaption>Fig.11 - Video Screenshot.</figcaption>
 <br> 
 
